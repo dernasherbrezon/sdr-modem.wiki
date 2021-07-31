@@ -24,4 +24,8 @@ For plutosmr-based tests Pluto's TX port was connected to Pluto's RX port.
 
 ### 16384 buffer
 
+![image](https://user-images.githubusercontent.com/1614424/127740898-9dd4fb8a-99c9-4e7d-aefd-c3a839de46e2.png)
+
 ### 8192 buffer
+
+![image](https://user-images.githubusercontent.com/1614424/127740945-aeaf8c75-ce00-445d-8e7e-d3261970331b.png)
