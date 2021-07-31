@@ -10,7 +10,7 @@ sdr-server has its own buffers, which should increase overall latency. Below is 
 
 The general idea of the test is to send payload via TX, receive from RX and measure the time difference. The payload length is 256 byte transferred using the single HDLC frame. Overall 325 bytes:
 * 50 bytes training sequence (0b01010101)
-* 256 bytes payload
+* 265 bytes payload (original 256 bytes bit stuffed)
 * 10 bytes no signal (0b00000000)
 
 ### sdr-server
