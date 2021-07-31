@@ -8,7 +8,7 @@ sdr-server has its own buffers, which should increase overall latency. Below is 
 
 ## Testing environment
 
-The general idea of the test is to send payload via TX, receive from RX and measure the time difference. The payload length is 256 byte transferred within the single HDLC frame.
+The general idea of the test is to send payload via TX, receive from RX and measure the time difference. The payload length is 256 byte transferred using the single HDLC frame.
 
 ### sdr-server
 
