@@ -14,9 +14,13 @@ The general idea of the test is to send payload via TX, receive from RX and meas
 
 For sdr-server test Pluto's TX port was connected to RTL-SDR RX port.
 
+![IMG_1375](https://user-images.githubusercontent.com/1614424/127741037-10060152-b928-4b41-814c-2ee1cb31d328.jpg)
+
 ### plutosdr
 
 For plutosmr-based tests Pluto's TX port was connected to Pluto's RX port.
+
+![IMG_1374](https://user-images.githubusercontent.com/1614424/127741043-ad35eb9d-4818-4ce4-82e2-5fc250b0f00a.jpg)
 
 ### 131072 buffer
 
