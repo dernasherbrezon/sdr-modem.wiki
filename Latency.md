@@ -13,6 +13,8 @@ The general idea of the test is to send payload via TX, receive from RX and meas
 * 265 bytes payload (original 256 bytes bit stuffed)
 * 10 bytes no signal (0b00000000)
 
+Modulation: 2FSK 9600 baud. Theoretical speed is 325 * 8 / 9600 = ~270ms.
+
 ### sdr-server
 
 For sdr-server test Pluto's TX port was connected to RTL-SDR RX port.
