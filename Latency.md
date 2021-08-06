@@ -23,7 +23,7 @@ For sdr-server test Pluto's TX port was connected to RTL-SDR RX port.
 
 ### plutosdr
 
-For plutosmr-based tests Pluto's TX port was connected to Pluto's RX port.
+For plutosdr-based tests Pluto's TX port was connected to Pluto's RX port.
 
 ![IMG_1374](https://user-images.githubusercontent.com/1614424/127741043-ad35eb9d-4818-4ce4-82e2-5fc250b0f00a.jpg)
 
